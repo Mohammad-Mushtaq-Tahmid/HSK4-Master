@@ -1,0 +1,360 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#8f1730">
+    <meta
+      name="description"
+      content="Build a steadier Mandarin study routine with HSK4 Master: grammar, vocabulary, reading, writing, listening, and focused review."
+    >
+    <meta property="og:title" content="HSK4 Master — Make Mandarin practice count">
+    <meta
+      property="og:description"
+      content="A focused Mandarin learning companion for HSK4 grammar, vocabulary, reading, writing, and review."
+    >
+    <meta property="og:type" content="website">
+    <title>HSK4 Master — Make Mandarin practice count</title>
+    <link rel="icon" type="image/png" href="assets/app-icon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    >
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+      crossorigin="anonymous"
+    >
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg site-nav" aria-label="Main navigation">
+      <div class="container">
+        <a class="navbar-brand brand-lockup" href="#home" aria-label="HSK4 Master home">
+          <img src="assets/app-icon.png" alt="" width="42" height="42">
+          <span>HSK4 <strong>Master</strong></span>
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#mainNavigation"
+          aria-controls="mainNavigation"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNavigation">
+          <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+            <li class="nav-item"><a class="nav-link" href="#features">What you can learn</a></li>
+            <li class="nav-item"><a class="nav-link" href="#coach">Misconception Coach</a></li>
+            <li class="nav-item">
+              <a
+                class="btn btn-nav"
+                href="https://apkpure.com/hsk-4-master-learn-chinese/com.example.chinese_learner_project"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Get it on APKPure <span aria-hidden="true">↗</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <main>
+      <section class="hero-section" id="home">
+        <div class="hero-glow hero-glow-one" aria-hidden="true"></div>
+        <div class="hero-glow hero-glow-two" aria-hidden="true"></div>
+        <div class="container hero-content">
+          <div class="row align-items-center gy-5">
+            <div class="col-lg-6 hero-copy">
+              <p class="eyebrow"><span class="eyebrow-dot"></span> YOUR NEXT CHAPTER IN CHINESE</p>
+              <h1>Make every study session <span>count.</span></h1>
+              <p class="hero-lede">
+                Grammar, vocabulary, reading and more—brought together in one
+                thoughtful companion for your HSK4 journey.
+              </p>
+              <div class="d-flex flex-wrap gap-3 hero-actions">
+                <a class="btn btn-gold btn-lg" href="#features">
+                  Find your learning flow <span aria-hidden="true">↓</span>
+                </a>
+                <a
+                  class="btn btn-outline-light btn-lg"
+                  href="https://apkpure.com/hsk-4-master-learn-chinese/com.example.chinese_learner_project"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Download for Android
+                </a>
+              </div>
+              <div class="hero-proof">
+                <span class="proof-icon" aria-hidden="true">学</span>
+                <p><strong>Practice with purpose.</strong><br>Learn a little, understand a lot.</p>
+              </div>
+            </div>
+
+            <div class="col-lg-6 hero-visual">
+              <div class="visual-orbit orbit-one" aria-hidden="true"></div>
+              <div class="visual-orbit orbit-two" aria-hidden="true"></div>
+              <span class="floating-glyph glyph-one" aria-hidden="true">学</span>
+              <span class="floating-glyph glyph-two" aria-hidden="true">好</span>
+              <div class="float-note note-top" aria-hidden="true">
+                <span class="note-icon note-icon-gold">文</span>
+                <span><strong>Grammar in context</strong><small>Learn the pattern</small></span>
+              </div>
+
+              <div class="phone-scene" id="phoneScene">
+                <div class="phone-frame">
+                  <div class="phone-screen">
+                    <div class="phone-status"><span>9:41</span><span>●●● ▰</span></div>
+                    <div class="phone-greeting">
+                      <div>
+                        <span class="phone-kicker">YOUR STUDY SPACE</span>
+                        <h2>你好, learner</h2>
+                      </div>
+                      <span class="avatar-dot" aria-hidden="true">学</span>
+                    </div>
+                    <div class="daily-card">
+                      <div class="daily-card-top">
+                        <span class="mini-label">TODAY'S FOCUS</span>
+                        <span class="streak-chip"><span aria-hidden="true">✦</span> Keep going</span>
+                      </div>
+                      <h3>Small steps.<br>Stronger Chinese.</h3>
+                      <div class="progress-label"><span>Your learning rhythm</span><strong>Keep it steady</strong></div>
+                      <div class="progress-track"><span></span></div>
+                    </div>
+                    <div class="phone-section-heading"><h3>Choose a practice</h3><span>Explore</span></div>
+                    <div class="practice-grid">
+                      <div class="practice-tile tile-red"><span>文</span><strong>Grammar</strong><small>Patterns &amp; use</small></div>
+                      <div class="practice-tile tile-gold"><span>词</span><strong>Vocabulary</strong><small>Words in context</small></div>
+                      <div class="practice-tile tile-blue"><span>读</span><strong>Reading</strong><small>Read and respond</small></div>
+                      <div class="practice-tile tile-green"><span>写</span><strong>Writing</strong><small>Build a sentence</small></div>
+                    </div>
+                    <div class="phone-bottom-nav" aria-hidden="true">
+                      <span class="active"><b>⌂</b>Home</span>
+                      <span><b>▤</b>Practice</span>
+                      <span><b>◷</b>Progress</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="float-note note-bottom" aria-hidden="true">
+                <span class="note-icon note-icon-rose">✓</span>
+                <span><strong>Review what tripped you up</strong><small>Turn a miss into a next step</small></span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <a class="scroll-cue" href="#features"><span></span>SCROLL TO EXPLORE</a>
+      </section>
+
+      <section class="learning-strip" aria-label="Learning areas">
+        <div class="container">
+          <p>One learning space for</p>
+          <div class="learning-strip-items">
+            <span><i class="strip-dot dot-red"></i> Grammar</span>
+            <span><i class="strip-dot dot-gold"></i> Vocabulary</span>
+            <span><i class="strip-dot dot-blue"></i> Reading</span>
+            <span><i class="strip-dot dot-green"></i> Writing</span>
+            <span><i class="strip-dot dot-purple"></i> Listening</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-space features-section" id="features">
+        <div class="container">
+          <div class="section-heading text-center reveal">
+            <p class="eyebrow eyebrow-dark">A PRACTICE ROUTINE THAT FITS</p>
+            <h2>Everything you need to <span>keep moving.</span></h2>
+            <p>Switch between focused exercises and build confidence one skill at a time.</p>
+          </div>
+
+          <div class="row g-4 feature-grid">
+            <div class="col-md-6 col-xl-3 reveal">
+              <article class="feature-card">
+                <div class="feature-icon icon-grammar">文</div>
+                <p class="feature-number">01 / GRAMMAR</p>
+                <h3>See how Chinese fits together.</h3>
+                <p>Review clear grammar points, examples, and quick fill-in practice.</p>
+                <a href="#coach" class="feature-link">Practice with feedback <span aria-hidden="true">→</span></a>
+              </article>
+            </div>
+            <div class="col-md-6 col-xl-3 reveal">
+              <article class="feature-card">
+                <div class="feature-icon icon-words">词</div>
+                <p class="feature-number">02 / VOCABULARY</p>
+                <h3>Put useful words to work.</h3>
+                <p>Explore HSK vocabulary, examples, and sentence-making activities.</p>
+                <a href="#coach" class="feature-link">Build your word sense <span aria-hidden="true">→</span></a>
+              </article>
+            </div>
+            <div class="col-md-6 col-xl-3 reveal">
+              <article class="feature-card">
+                <div class="feature-icon icon-reading">读</div>
+                <p class="feature-number">03 / READING</p>
+                <h3>Read for meaning, not just words.</h3>
+                <p>Practice reading with fill-in-the-blank and sentence-order exercises.</p>
+                <a href="#coach" class="feature-link">Strengthen comprehension <span aria-hidden="true">→</span></a>
+              </article>
+            </div>
+            <div class="col-md-6 col-xl-3 reveal">
+              <article class="feature-card">
+                <div class="feature-icon icon-listen">听</div>
+                <p class="feature-number">04 / MORE SKILLS</p>
+                <h3>Keep your learning balanced.</h3>
+                <p>Explore writing, listening, study progress, and other practice tools.</p>
+                <a href="#routine" class="feature-link">Find your next step <span aria-hidden="true">→</span></a>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="coach-section section-space" id="coach">
+        <div class="container">
+          <div class="row align-items-center gy-5">
+            <div class="col-lg-5 reveal">
+              <p class="eyebrow eyebrow-dark">A BETTER WAY TO REVIEW</p>
+              <h2>Meet your <span>Misconception Coach.</span></h2>
+              <p class="coach-copy">
+                An incorrect answer can be a useful clue. Revisit saved mistakes,
+                compare your response with the expected answer, and try the
+                concept again in a focused practice track.
+              </p>
+              <ul class="coach-points">
+                <li><span>✓</span> Separate tracks for different practice types</li>
+                <li><span>✓</span> Mistake history stays available on your device</li>
+                <li><span>✓</span> Clear, rule-based feedback—no AI guesses</li>
+              </ul>
+              <a class="text-link" href="#routine">See the learning flow <span aria-hidden="true">→</span></a>
+            </div>
+            <div class="col-lg-7 reveal">
+              <div class="coach-demo-card">
+                <div class="demo-window-bar">
+                  <div class="window-dots" aria-hidden="true"><i></i><i></i><i></i></div>
+                  <span>YOUR PRACTICE PREVIEW</span>
+                  <span class="demo-live"><i></i> READY TO REVIEW</span>
+                </div>
+                <div class="demo-content">
+                  <div class="demo-tabs" role="group" aria-label="Practice preview">
+                    <button class="demo-tab active" type="button" aria-pressed="true" data-demo="reading">Reading</button>
+                    <button class="demo-tab" type="button" aria-pressed="false" data-demo="writing">Writing</button>
+                    <button class="demo-tab" type="button" aria-pressed="false" data-demo="review">Review</button>
+                  </div>
+                  <div class="demo-panel" id="demoPanel" role="tabpanel" aria-live="polite">
+                    <div class="demo-panel-heading">
+                      <span class="demo-topic-icon" id="demoIcon">读</span>
+                      <div><p class="mini-label" id="demoLabel">READING · FILL IN THE BLANKS</p><h3 id="demoTitle">Use the sentence as your clue.</h3></div>
+                    </div>
+                    <div class="demo-question" id="demoQuestion">
+                      他每天认真练习，<span class="answer-blank">_____</span>进步很快。
+                    </div>
+                    <div class="demo-options" id="demoOptions">
+                      <span class="demo-option">虽然</span>
+                      <span class="demo-option selected">所以</span>
+                      <span class="demo-option">或者</span>
+                    </div>
+                    <div class="demo-feedback" id="demoFeedback">
+                      <span class="feedback-check">↗</span>
+                      <p><strong>Look at the connection.</strong><br>The saved explanation helps you review why the answer fits.</p>
+                    </div>
+                  </div>
+                  <div class="demo-footer"><span><i></i> Practice preview</span><span>Small steps add up <b aria-hidden="true">✦</b></span></div>
+                </div>
+                <div class="demo-orbit demo-orbit-a" aria-hidden="true"></div>
+                <div class="demo-orbit demo-orbit-b" aria-hidden="true"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="routine-section section-space" id="routine">
+        <div class="container">
+          <div class="section-heading text-center reveal">
+            <p class="eyebrow eyebrow-dark">LEARN · PRACTICE · REVIEW</p>
+            <h2>A little structure goes <span>a long way.</span></h2>
+            <p>Choose a skill, try an exercise, and use your results to decide what to revisit.</p>
+          </div>
+          <div class="routine-track reveal">
+            <div class="routine-line" aria-hidden="true"></div>
+            <article class="routine-step">
+              <span class="step-index">01</span>
+              <div class="step-icon step-icon-learn">看</div>
+              <p class="step-label">LEARN</p>
+              <h3>Explore a concept</h3>
+              <p>Start with a grammar point, a useful word, or a new skill.</p>
+            </article>
+            <article class="routine-step">
+              <span class="step-index">02</span>
+              <div class="step-icon step-icon-practice">练</div>
+              <p class="step-label">PRACTICE</p>
+              <h3>Try it in context</h3>
+              <p>Use focused activities to apply what you have just learned.</p>
+            </article>
+            <article class="routine-step">
+              <span class="step-index">03</span>
+              <div class="step-icon step-icon-review">记</div>
+              <p class="step-label">REVIEW</p>
+              <h3>Turn misses into clues</h3>
+              <p>Revisit mistakes and practice the ideas that need another look.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="closing-section">
+        <div class="container">
+          <div class="closing-card reveal">
+            <div class="closing-decoration" aria-hidden="true">学</div>
+            <p class="eyebrow">AVAILABLE ON APKPURE</p>
+            <h2>Make room for a little more <span>你好.</span></h2>
+            <p>Get HSK 4 Master for Android from its APKPure listing.</p>
+            <a
+              class="btn btn-gold btn-lg"
+              href="https://apkpure.com/hsk-4-master-learn-chinese/com.example.chinese_learner_project"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Visit APKPure to download <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-3">
+        <a class="brand-lockup footer-brand" href="#home">
+          <img src="assets/app-icon.png" alt="" width="34" height="34">
+          <span>HSK4 <strong>Master</strong></span>
+        </a>
+        <p>Made for curious minds learning Mandarin.</p>
+        <a
+          class="footer-link"
+          href="https://apkpure.com/hsk-4-master-learn-chinese/com.example.chinese_learner_project"
+          target="_blank"
+          rel="noopener noreferrer"
+        >APKPure download page <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="container footer-bottom">
+        <span>© <span id="currentYear"></span> HSK4 Master</span>
+        <span>Learn at your own pace.</span>
+      </div>
+    </footer>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+      crossorigin="anonymous"
+    ></script>
+    <script src="script.js" defer></script>
+  </body>
+</html>
