@@ -1311,6 +1311,69 @@ a {
   font-size: 0.68rem;
 }
 
+.about-section {
+  padding: 6rem 0 3.5rem;
+  border-top: 1px solid var(--line);
+  background: #fff;
+}
+
+.team-card {
+  height: 100%;
+  padding: 1.8rem 1.3rem;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  text-align: center;
+}
+
+.team-avatar {
+  display: grid;
+  width: 72px;
+  height: 72px;
+  margin: 0 auto 1.1rem;
+  place-items: center;
+  border-radius: 50%;
+  color: var(--brand);
+  background: #f9e9ed;
+  font-family: var(--font-display);
+  font-size: 1.4rem;
+  font-weight: 800;
+}
+
+.team-photo {
+  display: block;
+  width: 96px;
+  height: 96px;
+  margin: 0 auto 1.1rem;
+  border: 3px solid var(--gold);
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.team-card h3 {
+  margin: 0 0 0.25rem;
+  font-family: var(--font-display);
+  font-size: 1.08rem;
+  font-weight: 800;
+}
+
+.team-card p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.84rem;
+  line-height: 1.65;
+}
+
+.team-card .team-role {
+  margin-bottom: 0.7rem;
+  color: var(--brand);
+  font-weight: 700;
+}
+
+.advisor-card {
+  border-color: var(--gold);
+  background: var(--paper);
+}
+
 .reveal {
   opacity: 0;
   transform: translateY(22px);
